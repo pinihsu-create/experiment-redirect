@@ -43,7 +43,7 @@
   let group = (params.get("force")==="story" || params.get("force")==="data") ? params.get("force") : null;
   if (!group) group = localStorage.getItem(GROUP_KEY);
   if (!group) {
-    group = Math.random() < 0.25 ? "story" : "data";
+    group = Math.random() < 0.2 ? "story" : "data";
     localStorage.setItem(GROUP_KEY, group);
   }
   params.delete("force"); // 清掉測試參數
